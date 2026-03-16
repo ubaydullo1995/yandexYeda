@@ -1,12 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Link FontAwesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css" />
     <title>yandexYeda</title>
-</head>
-<body>
-    
-</body>
+  </head>
+  <body>
+    <header class="header display">
+      <div class="header_left display">
+        <h1>Яндекс Еда</h1>
+        <div class="header_input">
+          <input type="text" placeholder="Найти в Еда" />
+          <i class="header_icen fa-solid fa-magnifying-glass"></i>
+        </div>
+        <button class="header_left_yellow">
+          <i class="fa-solid fa-arrow-pointer"></i> Укажите адрес
+        </button>
+      </div>
+      <div class="header_right display">
+        <i class="header_right_icen fa-solid fa-globe"></i>
+        <button class="header_left_dark_black">Войти</button>
+      </div>
+    </header>
+    <div class="bg_color">
+      <div class="max-width">
+        <div class="magazins">
+          <h1>Магазины</h1>
+          <div class="allMeg_cards">
+            <a href="https://lavka.yandex.ru">
+              <div class="allMeg_card">
+                <img src="./asste/lavka.png" alt="lavka" />
+                <div class="allMeg_name display">
+                  <h2 class="allMeg_foot">Яндекс лавка</h2>
+                </div>
+                <p class="allMeg_oclock">15-25 мин</p>
+                <p class="allMeg_kurer">до 50%</p>
+              </div>
+            </a>
+            <a href="https://eda.yandex.ru/retail/paterocka">
+              <div class="allMeg_card">
+                <img src="./asste/piytyorachka.png" alt="piytyorachka" />
+                <div class="allMeg_name display">
+                  <h2 class="allMeg_foot">Пятёрачка</h2>                  
+                </div>
+                <p class="allMeg_oclock">15-25 мин</p>
+              </div>
+            </a>
+            <a href="https://eda.yandex.ru/retail/magnit_celevaya">
+              <div class="allMeg_card">
+                <img src="./asste/magnit.png" alt="magnit" />
+                <div class="allMeg_name display">
+                  <h2 class="allMeg_foot">Магнит</h2>
+                </div>
+                <p class="allMeg_oclock">15-25 мин</p>
+              </div>
+            </a>
+            <a href="https://eda.yandex.ru/retail/azbuka_vkusa">
+              <div class="allMeg_card">
+                <img src="./asste/azbuka.png" alt="azbuka" />
+                <div class="allMeg_name display">
+                  <h2 class="allMeg_foot">Азбука вкуса</h2>
+                </div>
+                <p class="allMeg_oclock">15-25 мин</p>
+                <p class="allMeg_kurer">Доставка 0p</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="restrount">
+          <h1>Рестораны</h1>
+          <div class="sociols display">
+            <div class="sociol_left">
+              <a href="#">Все</a>
+              <a href="#">Самовывоз</a>
+              <a href="#">Бургеры</a>
+              <a href="#">Суши</a>
+              <a href="#">Пицца</a>
+              <a href="#">Вок</a>
+              <a href="#">Паста</a>
+              <a href="#">Завтраки</a>
+              <a href="#">Обеды</a>
+              <a href="#">Грузя</a>
+              <a href="#">Ещё</a>
+            </div>
+            <div class="sociol_right display">
+              <i class="fa-solid fa-sliders"></i>
+              <p>Сортировка</p>
+            </div>
+          </div>
+        </div>
+        <div class="card_foots">
+          <a href="./card.html">
+            <div class="card_foot">
+              <img src="./asste/burger1.webp" alt="burger1" />
+              <div class="card_name display">
+                <h2 class="name_foot">Бургер Кинг</h2>
+                <p><i class="name_icen fa-solid fa-star"></i>4.4(336)</p>
+              </div>
+              <p class="name_oclock">15-25 мин</p>
+              <p class="name_kurer">Бесплатная доставка</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
